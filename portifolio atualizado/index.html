@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>João Vitor — Front-end Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- MENU MOBILE OVERLAY -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#projetos" onclick="closeMobileMenu()">Projetos</a>
+        <a href="#sobre" onclick="closeMobileMenu()">Sobre</a>
+        <a href="#contato" class="mobile-cta" onclick="closeMobileMenu()">Contato</a>
+    </div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <a href="#hero" class="nav-logo"><span></span> João Vitor</a>
+
+        <!-- Links desktop -->
+        <ul class="nav-links">
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato" class="nav-cta">Contato</a></li>
+        </ul>
+
+        <!-- Botão hamburguer (só aparece no mobile) -->
+        <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+        <div class="hero-bg-orb orb1"></div>
+        <div class="hero-bg-orb orb2"></div>
+        <div class="hero-content">
+            <div class="hero-tag">Disponível para projetos</div>
+            <h1>
+                Desenvolvedor<br>
+                <em>Front-end.</em>
+            </h1>
+            <p class="hero-sub">
+                Crio interfaces modernas, funcionais e com atenção a cada detalhe. Do HTML ao JavaScript — transformo
+                ideias em experiências digitais reais.
+            </p>
+            <div class="hero-btns">
+                <a href="#projetos" class="btn-primary">Ver projetos →</a>
+                <a href="#contato" class="btn-secondary">Fale comigo</a>
+            </div>
+            <div class="hero-stack">
+                <span class="stack-badge">HTML5</span>
+                <span class="stack-badge">CSS3</span>
+                <span class="stack-badge">JavaScript</span>
+                <span class="stack-badge coming">React — em breve</span>
+            </div>
+        </div>
+    </section>
+
+    <div class="gradient-line"></div>
+
+    <!-- PROJECTS -->
+    <section id="projetos">
+        <p class="section-label fade-up">Portfólio</p>
+        <h2 class="fade-up">Projetos em destaque</h2>
+        <p class="section-sub fade-up">Cada projeto foi construído do zero, focado em design e funcionalidade real.</p>
+
+        <div class="projects-grid">
+            <div class="project-card fade-up">
+                <img class="project-img" src="./img/site apple.png" alt="Vitor Story — Apple Watch Store" />
+                <div class="project-info">
+                    <div class="project-tags"><span class="project-tag">E-commerce</span><span class="project-tag">HTML/CSS</span></div>
+                    <p class="project-name">Site Apple</p>
+                    <p class="project-desc">Loja de smartwatches com slider interativo, tema dark tech e botões de compra. Destaque para o Apple Watch Series 10.</p>
+                </div>
+            </div>
+
+            <div class="project-card fade-up">
+                <img class="project-img" src="./img/cafeteria.png" alt="Cafena — Café" />
+                <div class="project-info">
+                    <div class="project-tags"><span class="project-tag">Gastronomia</span><span class="project-tag">Landing Page</span></div>
+                    <p class="project-name">Cafeteria</p>
+                    <p class="project-desc">Site para cafeteria com fundo black, fotografia de impacto e call-to-action para pedidos. Layout editorial e premium.</p>
+                </div>
+            </div>
+
+            <div class="project-card fade-up">
+                <img class="project-img" src="./img/site portifolio.png" alt="Portfólio Pessoal" />
+                <div class="project-info">
+                    <div class="project-tags"><span class="project-tag">Portfólio</span><span class="project-tag">JavaScript</span></div>
+                    <p class="project-name">Portfólio — João Vitor</p>
+                    <p class="project-desc">Site pessoal de desenvolvedor front-end com seção de projetos, serviços e formulário de contato. Design dark e profissional.</p>
+                </div>
+            </div>
+
+            <div class="project-card fade-up">
+                <img class="project-img" src="./img/site cocacola.png" alt="Coca-Cola Clone" />
+                <div class="project-info">
+                    <div class="project-tags"><span class="project-tag">Clone UI</span><span class="project-tag">CSS Avançado</span></div>
+                    <p class="project-name">Coca-Cola Landing</p>
+                    <p class="project-desc">Recriação da landing page da Coca-Cola com paleta preto e vermelho, tipografia bold e produtos em destaque.</p>
+                </div>
+            </div>
+
+            <div class="project-card fade-up">
+                <img class="project-img" src="./img/site maqueagem.png" alt="Loja de Cosméticos" />
+                <div class="project-info">
+                    <div class="project-tags"><span class="project-tag">E-commerce de maquiagens</span><span class="project-tag">Design Feminino</span></div>
+                    <p class="project-name">Beleza que Transforma</p>
+                    <p class="project-desc">Landing page para cosméticos com estética suave, gradiente rosê e CTA para contato via WhatsApp.</p>
+                </div>
+            </div>
+
+            <div class="project-card fade-up">
+                <img class="project-img" src="./img/site nike.png" alt="Nike Dunk Low" />
+                <div class="project-info">
+                    <div class="project-tags"><span class="project-tag">Produto</span><span class="project-tag">Dark Theme</span></div>
+                    <p class="project-name">Nike Dunk Low</p>
+                    <p class="project-desc">Página de produto Nike com fundo dark vermelho, preço e botão "Adicionar ao Carrinho". Visual agressivo e moderno.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="gradient-line"></div>
+
+    <!-- ABOUT -->
+    <section id="sobre">
+        <div class="about-grid">
+            <div class="about-visual fade-up">
+                <div class="about-card">
+                    <div class="about-number">01</div>
+                    <p class="about-stat">Desenvolvedor Front-end em crescimento</p>
+                    <div class="about-stats">
+                        <div class="stat-box">
+                            <div class="stat-num">7+</div>
+                            <div class="stat-label">Projetos feitos</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-num">3</div>
+                            <div class="stat-label">Tecnologias dominadas</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-num">100%</div>
+                            <div class="stat-label">Comprometimento</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-num">∞</div>
+                            <div class="stat-label">Vontade de evoluir</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-text fade-up">
+                <p class="section-label">Sobre mim</p>
+                <h2>Código com propósito e design com intenção</h2>
+                <p>Sou <strong>João Vitor</strong>, desenvolvedor front-end baseado no Brasil. Estou construindo minha carreira com projetos reais, foco em qualidade e muita consistência.</p>
+                <p>Trabalho com <strong>HTML, CSS e JavaScript</strong> — e em breve React entra no stack. Cada projeto que entrego é pensado para funcionar bem e parecer profissional.</p>
+                <p>Se você precisa de um <strong>site, landing page ou interface</strong> para o seu negócio, vamos conversar.</p>
+                <div class="skills-list">
+                    <span class="skill-item">HTML5</span>
+                    <span class="skill-item">CSS3</span>
+                    <span class="skill-item">JavaScript</span>
+                    <span class="skill-item">Responsivo</span>
+                    <span class="skill-item">Git</span>
+                    <span class="skill-item">UI Design</span>
+                    <span class="skill-item">React — em breve</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="gradient-line"></div>
+
+    <!-- CONTACT -->
+    <section id="contato">
+        <div class="contact-wrapper">
+            <p class="section-label fade-up">Contato</p>
+            <h2 class="fade-up">Vamos trabalhar juntos?</h2>
+            <p class="section-sub fade-up">Preencha o formulário com seus dados e o que você precisa. Entrarei em contato o mais rápido possível.</p>
+
+            <form id="contactForm" class="fade-up" action="https://formcarry.com/s/WVbzGh-wkqc" method="POST"
+                enctype="multipart/form-data">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="name" placeholder="Seu nome completo" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required />
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">WhatsApp / Telefone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="(00) 90000-0000" />
+                    </div>
+                    <div class="form-group">
+                        <label for="service">O que você precisa?</label>
+                        <select id="service" name="service">
+                            <option value="">Selecione um serviço</option>
+                            <option>Landing Page</option>
+                            <option>Site Institucional</option>
+                            <option>E-commerce</option>
+                            <option>Portfólio</option>
+                            <option>Outro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Mensagem</label>
+                    <textarea id="message" name="message" placeholder="Fale sobre seu projeto, prazo, referências..."></textarea>
+                </div>
+
+                <button type="submit" class="form-submit">Enviar mensagem →</button>
+            </form>
+
+            <div class="form-success" id="formSuccess">
+                <span class="checkmark">✦</span>
+                <h3>Mensagem recebida!</h3>
+                <p>Obrigado pelo contato. Entrarei em breve para conversarmos sobre seu projeto.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 João Vitor — Desenvolvedor Front-end</p>
+        <div class="footer-links">
+            <a href="#">Instagram</a>
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
